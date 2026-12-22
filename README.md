@@ -10,6 +10,9 @@
 [![Tests](https://img.shields.io/badge/Tests-18%20Passed-10B981?style=for-the-badge&logo=pytest&logoColor=white)](https://pytest.org)
 [![Docker](https://img.shields.io/badge/Docker-Ready-2496ED?style=for-the-badge&logo=docker&logoColor=white)](https://docker.com)
 [![Status](https://img.shields.io/badge/Status-Production%20Ready-059669?style=for-the-badge)]()
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-Render-10B981?style=for-the-badge)](https://ecosort-ai-g11o.onrender.com)
+
+> **🌐 Live Public App:** https://ecosort-ai-g11o.onrender.com
 
 **EcoSort AI** is an enterprise-grade computer vision platform and circular economy intelligence system engineered for automated municipal and commercial waste segregation. Built and spearheaded by **[Nemaan (Shaikh Nemaan)](https://github.com/Nemo1506)**, the platform integrates **MobileNetV2 transfer learning**, **Explainable AI (Grad-CAM)**, and a **cyberpunk-emerald glassmorphic Streamlit interface** to bridge real-time neural vision with localized municipal recycling regulations across the globe.
 
